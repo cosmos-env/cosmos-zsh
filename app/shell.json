@@ -1,0 +1,13 @@
+{
+  "shell": "zsh",
+  "prompt": "{host}%",
+  "description": "Z Shell for Cosmos: autosuggestions, spelling correction, plugin ecosystem. The default shell.",
+  "features": [
+    "autosuggestions",
+    "spelling-correction",
+    "extended-globbing",
+    "plugin-system"
+  ],
+  "upstream_prompt": "%m%#",
+  "upstream_source": "zsh Parameters: PS1 default '%m%#' (zsh.sourceforge.io)"
+}

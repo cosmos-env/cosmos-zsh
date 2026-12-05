@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.shell.zsh",
+  "name": "Zsh",
+  "version": "1.0.0",
+  "kind": "shell",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "zsh"
+  ]
+}
